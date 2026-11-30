@@ -13,3 +13,11 @@ backend/data/
 *.swp
 *.swo
 *.swn
+
+# Planning notes, review reports and agent folders: not product code.
+# Backed up outside the repo; see the pull request that added this block.
+/docs/calc-redesign/review.md
+/docs/calc-redesign/review-all-pages.md
+/docs/superpowers/
+.claude/
+.playwright-cli/
